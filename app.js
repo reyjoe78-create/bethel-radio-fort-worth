@@ -52,3 +52,15 @@ window.addEventListener("appinstalled",()=>{installButton.hidden=true;});
 if("serviceWorker" in navigator && location.protocol.startsWith("http")){
   window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
 }
+if ("mediaSession" in navigator) {
+  navigator.mediaSession.metadata = new MediaMetadata({
+    title: "Bethel Radio Fort Worth",
+    artist: "Live Radio",
+    album: "99.9 FM • 760 AM",
+    artwork: [{ src: "./assets/icon.svg", sizes: "any", type: "image/svg+xml" }]
+  });
+  navigator.mediaSession.setActionHandler("play", () => audio.play().catch(() => {}));
+  navigator.mediaSession.setActionHandler("pause", () => audio.pause());
+  audio.addEventListener("playing", () => { navigator.mediaSession.playbackState = "playing"; });
+  audio.addEventListener("pause", () => { navigator.mediaSession.playbackState = "paused"; });
+}
