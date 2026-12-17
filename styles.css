@@ -1,0 +1,42 @@
+*{box-sizing:border-box}
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#fff;background:#0739d5}
+html{min-height:100%;background:#0739d5}
+body{margin:0;min-height:100vh;background:
+radial-gradient(ellipse at 12% 8%,rgba(41,139,255,.92),transparent 40%),
+radial-gradient(ellipse at 90% 90%,rgba(0,14,128,.8),transparent 48%),
+linear-gradient(135deg,#0878fa 0%,#1748dc 46%,#071a98 100%);background-attachment:fixed}
+button,a{font:inherit}
+.page{width:min(100%,720px);min-height:100vh;margin:auto;padding:calc(20px + env(safe-area-inset-top)) 22px calc(24px + env(safe-area-inset-bottom));display:flex;flex-direction:column}
+.topbar{display:flex;justify-content:space-between;align-items:center;min-height:36px}
+.station-label{display:flex;align-items:center;gap:9px;font-size:10px;font-weight:850;letter-spacing:.16em;color:#e9f1ff}
+.status-light,.live-dot{width:8px;height:8px;border-radius:50%;background:#ffd52d;box-shadow:0 0 0 5px #ffd52d25}
+.install-button{border:1px solid #ffffff80;color:#fff;background:#ffffff18;border-radius:999px;padding:9px 15px;font-size:12px;font-weight:750}
+.brand{text-align:center;padding:42px 0 28px}
+.logo{display:block;width:min(94%,540px);height:auto;margin:auto;filter:drop-shadow(0 8px 18px #00134c55)}
+.tagline{margin:17px 0 7px;font-size:12px;letter-spacing:.27em;font-weight:850}
+.frequencies{margin:0;color:#ffdf42;font-size:14px;font-weight:850;letter-spacing:.14em}
+.frequencies span{color:#ffffffa8;padding:0 7px}
+.player{position:relative;overflow:hidden;text-align:center;border:1px solid #ffffff48;border-radius:28px;padding:27px 20px 25px;background:linear-gradient(145deg,#061d75cc,#071148b8);box-shadow:0 22px 65px #00104c55,inset 0 1px #ffffff26;backdrop-filter:blur(14px)}
+.live-label{display:flex;align-items:center;justify-content:center;gap:9px;font-size:10px;letter-spacing:.2em;font-weight:900;color:#ffe04a}
+.live-dot{width:7px;height:7px}
+.soundwave{height:42px;display:flex;align-items:center;justify-content:center;gap:4px;margin:21px auto 8px}
+.soundwave i{width:4px;height:12px;border-radius:10px;background:#f6d33b;opacity:.9}
+.soundwave i:nth-child(2n){height:23px}.soundwave i:nth-child(3n){height:32px}.soundwave i:nth-child(4n){height:17px}
+.soundwave.playing i{animation:wave .72s ease-in-out infinite alternate}
+.soundwave.playing i:nth-child(2n){animation-delay:.18s}.soundwave.playing i:nth-child(3n){animation-delay:.36s}
+@keyframes wave{from{transform:scaleY(.35)}to{transform:scaleY(1.35)}}
+h1{font-size:clamp(24px,5vw,33px);margin:8px 0 5px;letter-spacing:-.04em}
+.player-status{margin:0;color:#d8e4ff;font-size:13px;min-height:20px}
+.play-button{display:grid;place-items:center;width:82px;height:82px;border:0;border-radius:50%;margin:24px auto 12px;color:#071b70;background:linear-gradient(145deg,#ffeb87,#f1c000);box-shadow:0 8px 28px #f5ca3155,inset 0 2px 2px #fff9;cursor:pointer;transition:transform .15s}
+.play-button:active{transform:scale(.95)}
+.play-button svg{width:31px;height:31px;fill:currentColor}
+.play-hint{font-size:9px;font-weight:900;letter-spacing:.22em;color:#d9e3ff}
+.mission{display:flex;align-items:center;gap:15px;margin:20px 0 0;padding:17px 19px;border:1px solid #ffffff35;border-radius:18px;background:#07154e70;backdrop-filter:blur(10px)}
+.mission-symbol{width:42px;height:42px;display:grid;place-items:center;flex:none;border-radius:13px;background:#f3cc27;color:#071b70;font-size:24px;font-weight:900}
+.mission strong{font-size:14px}.mission p{margin:4px 0 0;color:#d3defb;font-size:12px}
+.quick-links{display:flex;justify-content:center;gap:24px;margin:19px 0 4px}
+.quick-links a{color:#eef3ff;font-size:12px;text-decoration:none;border-bottom:1px solid #ffffff75;padding-bottom:3px}
+footer{margin-top:auto;padding-top:32px;text-align:center;color:#e8edff;font-size:10px;font-weight:900;letter-spacing:.2em;display:flex;flex-direction:column;gap:7px}
+footer span{font-size:11px;font-weight:400;letter-spacing:0;color:#c5d3ff}
+@media(min-height:850px){.brand{padding-top:62px;padding-bottom:38px}.player{padding-top:34px;padding-bottom:31px}}
+@media(max-width:380px){.page{padding-left:16px;padding-right:16px}.brand{padding-top:34px}.logo{width:100%}}
