@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developers.cloudflare.com/workers/wrangler/config-schema.json",
+  "name": "bethel-radio-fort-worth",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "."
+  }
+}
