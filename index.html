@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0739d5">
+  <meta name="description" content="Listen live to Bethel Radio Fort Worth — a voice of hope.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/icon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Bethel Radio Fort Worth</title>
+  <script src="./stream-config.js"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <span class="station-label"><span class="status-light"></span> BETHEL RADIO · FORT WORTH</span>
+      <button id="installButton" class="install-button" hidden>Install app</button>
+    </header>
+
+    <section class="brand" aria-label="Bethel Radio Fort Worth">
+      <img src="./assets/bethel-radio-logo.svg" alt="Bethel Radio Fort Worth" class="logo">
+      <p class="tagline">UNA VOZ DE ESPERANZA</p>
+      <p class="frequencies">99.9 FM <span>•</span> 760 AM</p>
+    </section>
+
+    <section class="player" aria-label="Live radio player">
+      <div class="live-label"><span class="live-dot"></span> LISTEN LIVE</div>
+      <div class="soundwave" id="soundwave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <h1>Bethel Radio</h1>
+      <p id="playerStatus" class="player-status" role="status" aria-live="polite">Ready to connect</p>
+      <button id="playButton" class="play-button" type="button" aria-label="Play live radio">
+        <svg id="playIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.6c0-1 1.1-1.5 1.9-1l10 6.4a1.2 1.2 0 0 1 0 2L9.9 19.4c-.8.5-1.9 0-1.9-1V5.6Z"/></svg>
+        <svg id="pauseIcon" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg>
+      </button>
+      <span class="play-hint">TAP TO <b id="playHint">PLAY</b></span>
+      <audio id="radioAudio" preload="none" playsinline></audio>
+    </section>
+
+    <section class="mission">
+      <div class="mission-symbol" aria-hidden="true">♫</div>
+      <div><strong>Faith · Hope · Inspiration</strong><p>Stay connected wherever you go.</p></div>
+    </section>
+
+    <nav class="quick-links" aria-label="More from Bethel Radio">
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <a href="mailto:info@bethelradiofw.com">Contact</a>
+    </nav>
+
+    <footer><strong>BETHEL RADIO FORT WORTH</strong><span>A voice of hope for your day.</span></footer>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
