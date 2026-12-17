@@ -1,0 +1,19 @@
+{
+  "name": "Bethel Radio Fort Worth",
+  "short_name": "Bethel Radio",
+  "description": "Listen live to Bethel Radio Fort Worth — a voice of hope.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#071a98",
+  "theme_color": "#0739d5",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
