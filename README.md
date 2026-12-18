@@ -47,3 +47,8 @@ The current station links show the server `https://c25.radioboss.fm` and the sta
 The Worker provides a same-origin `/api/now-playing` endpoint and keeps the RadioBOSS API key on the server. The browser polls for updates every 30 seconds.
 
 RadioBOSS API documentation: https://www.radioboss.fm/support/radioboss-cloud/api/api-info/
+
+
+## Station configuration
+
+The Worker defaults to the RadioBOSS Cloud server `https://c25.radioboss.fm` and station ID `419`. Only the API key needs to be added as a Cloudflare runtime secret named `RADIOBOSS_API_KEY`.
