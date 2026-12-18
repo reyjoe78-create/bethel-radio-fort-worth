@@ -61,7 +61,8 @@ playButton.addEventListener("click",async()=>{
   if(!streamUrl){statusText.textContent="The station stream has not been configured.";return;}
   if(!audio.paused){audio.pause();renderPlayback(false);statusText.textContent="Playback paused";return;}
   try{
-    if(!audio.src)audio.src=streamUrl;
+    if(audio.src!==streamUrl)audio.src=streamUrl;
+    audio.load();
     statusText.textContent="Connecting to Bethel Radio…";
     await audio.play();
     renderPlayback(true);
