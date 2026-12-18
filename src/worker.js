@@ -13,6 +13,8 @@ function getTrackAttributes(track){
   return track && track["@attributes"] ? track["@attributes"] : {};
 }
 
+// Deploy trigger: RadioBOSS now-playing integration.
+
 export default {
   async fetch(request,env){
     const url=new URL(request.url);
