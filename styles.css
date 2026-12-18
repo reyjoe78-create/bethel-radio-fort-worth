@@ -52,3 +52,7 @@ body{background-image:url("data:image/webp;base64,UklGRgYEAABXRUJQVlA4IPoDAADQMw
 .volume-slider::-moz-range-thumb{width:12px;height:12px;border:2px solid #ffffff;border-radius:50%;background:#f5ca23;box-shadow:0 1px 7px #0005}
 .volume-value{min-width:36px;color:#f5dc63;font-size:11px;font-weight:800;text-align:right;font-variant-numeric:tabular-nums}
 .mute-button:focus-visible,.volume-slider:focus-visible{outline:2px solid #fff;outline-offset:4px}
+
+
+/* Safari/iOS: respect hidden on inactive SVG player controls */
+svg[hidden]{display:none!important}
