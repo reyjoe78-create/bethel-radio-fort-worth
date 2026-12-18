@@ -56,3 +56,8 @@ body{background-image:url("data:image/webp;base64,UklGRgYEAABXRUJQVlA4IPoDAADQMw
 
 /* Safari/iOS: respect hidden on inactive SVG player controls */
 svg[hidden]{display:none!important}
+
+
+/* WhatsApp contact link in the footer */
+footer .whatsapp-link{color:#ffe04a;text-decoration:none;font-weight:700;letter-spacing:.02em}
+footer .whatsapp-link:hover,footer .whatsapp-link:focus-visible{text-decoration:underline}
