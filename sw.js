@@ -6,7 +6,7 @@ const APP_SHELL = [
   "./app.js",
   "./stream-config.js",
   "./manifest.webmanifest",
-  "./assets/bethel-radio-logo.svg",
+  "./assets/bethel-radio-logo.webp",
   "./assets/icon.svg"
 ];
 
