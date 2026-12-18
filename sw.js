@@ -1,4 +1,4 @@
-const CACHE_NAME = "bethel-radio-shell-v2";
+const CACHE_NAME = "bethel-radio-shell-v3";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -6,7 +6,7 @@ const APP_SHELL = [
   "./app.js",
   "./stream-config.js",
   "./manifest.webmanifest",
-  "./assets/bethel-radio-logo.webp",
+  "./assets/bethel-radio-logo.svg",
   "./assets/icon.svg"
 ];
 
