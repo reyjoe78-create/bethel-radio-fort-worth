@@ -18,7 +18,7 @@ export default {
     const url=new URL(request.url);
     if(url.pathname==="/api/now-playing"){
       if(request.method!=="GET") return jsonResponse({error:"Method not allowed"},405);
-      const base=(env.RADIOBOSS_API_BASE_URL||"https://c25.radioboss.fm").replace(/\\/+$/,"");
+      const base=(env.RADIOBOSS_API_BASE_URL||"https://c25.radioboss.fm").replace(/\/+$/,"");
       const stationId=(env.RADIOBOSS_STATION_ID||"").trim();
       const apiKey=(env.RADIOBOSS_API_KEY||"").trim();
 
