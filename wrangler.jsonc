@@ -3,6 +3,7 @@
   "name": "bethel-radio-fort-worth",
   "main": "src/worker.js",
   "compatibility_date": "2026-12-18",
+  // Footer contact details are included in the deployed static assets.
   // Listener assets and stream configuration are deployed with this Worker.
   "assets": {
     "directory": ".",
