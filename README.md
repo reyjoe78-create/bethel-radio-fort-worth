@@ -32,3 +32,17 @@ The stream URL lives in `stream-config.js`. It is currently configured to the st
 ## Privacy
 
 This app does not collect listener accounts or personal data. The browser connects to the configured third-party audio stream when a listener presses Play.
+
+## Live track information (RadioBOSS API)
+
+The app can show the current song, the next scheduled song (when RadioBOSS provides it), and the five most recently played tracks.
+
+To enable it, configure these values on the Cloudflare Worker:
+
+1. `RADIOBOSS_API_BASE_URL` (Variable): the API base URL shown in RadioBOSS Cloud's **Information** section. It is expected to look like `https://c25.radioboss.fm`.
+2. `RADIOBOSS_STATION_ID` (Variable): the Station ID shown in the same **Information** section. Do not assume this is the stream path number; use the Station ID from the control panel.
+3. `RADIOBOSS_API_KEY` (Secret): generate or copy the API key in RadioBOSS Cloud under **Settings → Account**. Add it as a Cloudflare Worker secret. Never put this key in GitHub or browser code.
+
+The Worker provides a same-origin `/api/now-playing` endpoint and keeps the RadioBOSS API key on the server. The browser polls for updates every 30 seconds.
+
+RadioBOSS API documentation: https://www.radioboss.fm/support/radioboss-cloud/api/api-info/
