@@ -58,6 +58,21 @@ body{background-image:url("data:image/webp;base64,UklGRgYEAABXRUJQVlA4IPoDAADQMw
 svg[hidden]{display:none!important}
 
 
-/* WhatsApp contact link in the footer */
-footer .whatsapp-link{color:#ffe04a;text-decoration:none;font-weight:700;letter-spacing:.02em}
-footer .whatsapp-link:hover,footer .whatsapp-link:focus-visible{text-decoration:underline}
+/* WhatsApp contact link in the footer — gold gradient to match the Fort Worth logo */
+footer .whatsapp-link{
+  display:inline-block;
+  background:linear-gradient(180deg,#ffe55a 0%,#eeb700 100%);
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:transparent;
+  -webkit-text-fill-color:transparent;
+  text-decoration:none!important;
+  font-weight:800;
+  letter-spacing:.02em;
+}
+footer .whatsapp-link:hover,
+footer .whatsapp-link:focus,
+footer .whatsapp-link:focus-visible,
+footer .whatsapp-link:active{
+  text-decoration:none!important;
+}
