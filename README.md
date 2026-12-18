@@ -39,9 +39,10 @@ The app can show the current song, the next scheduled song (when RadioBOSS provi
 
 To enable it, configure these values on the Cloudflare Worker:
 
-1. `RADIOBOSS_API_BASE_URL` (Variable): the API base URL shown in RadioBOSS Cloud's **Information** section. It is expected to look like `https://c25.radioboss.fm`.
-2. `RADIOBOSS_STATION_ID` (Variable): the Station ID shown in the same **Information** section. Do not assume this is the stream path number; use the Station ID from the control panel.
-3. `RADIOBOSS_API_KEY` (Secret): generate or copy the API key in RadioBOSS Cloud under **Settings → Account**. Add it as a Cloudflare Worker secret. Never put this key in GitHub or browser code.
+The current station links show the server `https://c25.radioboss.fm` and the station number `419` in the playlist and stream paths. These are preconfigured as defaults in the Worker.
+
+1. `RADIOBOSS_API_KEY` (Secret): generate or copy the API key in RadioBOSS Cloud under **Settings → Account**. Add it as a Cloudflare Worker secret. Never put this key in GitHub or browser code.
+2. Only if RadioBOSS shows different values in **Information → API**, add `RADIOBOSS_API_BASE_URL` and/or `RADIOBOSS_STATION_ID` as Worker variables to override the defaults.
 
 The Worker provides a same-origin `/api/now-playing` endpoint and keeps the RadioBOSS API key on the server. The browser polls for updates every 30 seconds.
 

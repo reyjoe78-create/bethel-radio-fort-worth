@@ -19,13 +19,13 @@ export default {
     if(url.pathname==="/api/now-playing"){
       if(request.method!=="GET") return jsonResponse({error:"Method not allowed"},405);
       const base=(env.RADIOBOSS_API_BASE_URL||"https://c25.radioboss.fm").replace(/\/+$/,"");
-      const stationId=(env.RADIOBOSS_STATION_ID||"").trim();
+      const stationId=(env.RADIOBOSS_STATION_ID||"419").trim();
       const apiKey=(env.RADIOBOSS_API_KEY||"").trim();
 
       if(!stationId || !apiKey){
         return jsonResponse({
           configured:false,
-          message:"Add the RadioBOSS Station ID and API Key in Cloudflare to display song information."
+          message:"Add the RadioBOSS API Key in Cloudflare to display song information. Station ID 419 and server c25.radioboss.fm are already configured."
         },503);
       }
 
