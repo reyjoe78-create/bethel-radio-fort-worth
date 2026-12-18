@@ -3,7 +3,7 @@
 Official open-source Progressive Web App (PWA) for Bethel Radio Fort Worth.
 
 - Live stream: RadioBoss `https://c25.radioboss.fm/stream/419`
-- Station frequencies: 99.9 FM · 760 AM
+- Station identification: 99.9 FM - KFTW-LP
 - Public app domain planned: `https://app.bethelradiofw.com`
 - License: MIT
 
