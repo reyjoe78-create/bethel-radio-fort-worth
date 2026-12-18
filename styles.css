@@ -76,3 +76,11 @@ footer .whatsapp-link:focus-visible,
 footer .whatsapp-link:active{
   text-decoration:none!important;
 }
+
+
+/* Red live-status label and matching red indicator dot */
+.live-label{color:#ff3b3b}
+.live-dot{
+  background:#ff3030;
+  box-shadow:0 0 0 5px #ff303033,0 0 12px #ff303055;
+}
