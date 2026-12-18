@@ -36,6 +36,14 @@
         <svg id="playIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.6c0-1 1.1-1.5 1.9-1l10 6.4a1.2 1.2 0 0 1 0 2L9.9 19.4c-.8.5-1.9 0-1.9-1V5.6Z"/></svg>
         <svg id="pauseIcon" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg>
       </button>
+      <div class="volume-control" aria-label="Volume control">
+        <button id="muteButton" class="mute-button" type="button" aria-label="Mute volume" title="Mute volume">
+          <svg id="volumeIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3Zm12.5-.8a1 1 0 0 1 1.4 0 6.8 6.8 0 0 1 0 9.6 1 1 0 1 1-1.4-1.4 4.8 4.8 0 0 0 0-6.8 1 1 0 0 1 0-1.4Zm3-3a1 1 0 0 1 1.4 0 11 11 0 0 1 0 15.6 1 1 0 1 1-1.4-1.4 9 9 0 0 0 0-12.8 1 1 0 0 1 0-1.4Z"/></svg>
+          <svg id="mutedIcon" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M3 9v6h4l5 4V5L7 9H3Zm12.3.3 1.4-1.4 2.1 2.1 2.1-2.1 1.4 1.4-2.1 2.1 2.1 2.1-1.4 1.4-2.1-2.1-2.1 2.1-1.4-1.4 2.1-2.1-2.1-2.1Z"/></svg>
+        </button>
+        <input id="volumeSlider" class="volume-slider" type="range" min="0" max="100" step="1" value="80" aria-label="Volume level">
+        <output id="volumeValue" class="volume-value" for="volumeSlider">80%</output>
+      </div>
       <span class="play-hint">TAP TO <b id="playHint">PLAY</b></span>
       <audio id="radioAudio" preload="none" playsinline></audio>
     </section>

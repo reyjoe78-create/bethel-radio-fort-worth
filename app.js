@@ -7,7 +7,46 @@ const playHint=document.getElementById("playHint");
 const soundwave=document.getElementById("soundwave");
 const installButton=document.getElementById("installButton");
 const streamUrl=(window.BETHEL_STREAM_URL||"").trim();
+const muteButton=document.getElementById("muteButton");
+const volumeIcon=document.getElementById("volumeIcon");
+const mutedIcon=document.getElementById("mutedIcon");
+const volumeSlider=document.getElementById("volumeSlider");
+const volumeValue=document.getElementById("volumeValue");
+let lastAudibleVolume=80;
 let installPrompt=null;
+
+function renderVolume(){
+  const isMuted=audio.muted || audio.volume===0;
+  const level=isMuted?0:Math.round(audio.volume*100);
+  volumeSlider.value=String(level);
+  volumeSlider.style.setProperty("--volume-progress",level+"%");
+  volumeValue.value=level+"%";
+  volumeValue.textContent=level+"%";
+  volumeIcon.hidden=isMuted;
+  mutedIcon.hidden=!isMuted;
+  muteButton.setAttribute("aria-label",isMuted?"Unmute volume":"Mute volume");
+  muteButton.title=isMuted?"Unmute volume":"Mute volume";
+}
+
+function setVolume(level){
+  const safeLevel=Math.max(0,Math.min(100,Number(level)||0));
+  audio.volume=safeLevel/100;
+  audio.muted=safeLevel===0;
+  if(safeLevel>0)lastAudibleVolume=safeLevel;
+  renderVolume();
+}
+
+volumeSlider.addEventListener("input",()=>setVolume(volumeSlider.value));
+muteButton.addEventListener("click",()=>{
+  if(audio.muted || audio.volume===0){
+    setVolume(lastAudibleVolume||80);
+  }else{
+    lastAudibleVolume=Math.round(audio.volume*100)||80;
+    audio.muted=true;
+    renderVolume();
+  }
+});
+setVolume(80);
 
 function renderPlayback(isPlaying){
   playIcon.hidden=isPlaying;
@@ -56,7 +95,7 @@ if ("mediaSession" in navigator) {
   navigator.mediaSession.metadata = new MediaMetadata({
     title: "Bethel Radio Fort Worth",
     artist: "Live Radio",
-    album: "99.9 FM • 760 AM",
+    album: "99.9 FM - KFTW-LP",
     artwork: [{ src: "./assets/icon.svg", sizes: "any", type: "image/svg+xml" }]
   });
   navigator.mediaSession.setActionHandler("play", () => audio.play().catch(() => {}));
