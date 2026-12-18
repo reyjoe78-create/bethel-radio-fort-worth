@@ -5,6 +5,7 @@
   "compatibility_date": "2026-12-18",
   // Footer contact details are included in the deployed static assets.
   // Live indicator styling update included in this release.
+  // Rounded golden waveform styling included in this release.
   // Listener assets and stream configuration are deployed with this Worker.
   "assets": {
     "directory": ".",
