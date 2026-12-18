@@ -19,12 +19,28 @@ button,a{font:inherit}
 .player{position:relative;overflow:hidden;text-align:center;border:1px solid #ffffff48;border-radius:28px;padding:27px 20px 25px;background:linear-gradient(145deg,#061d75cc,#071148b8);box-shadow:0 22px 65px #00104c55,inset 0 1px #ffffff26;backdrop-filter:blur(14px)}
 .live-label{display:flex;align-items:center;justify-content:center;gap:9px;font-size:10px;letter-spacing:.2em;font-weight:900;color:#ffe04a}
 .live-dot{width:7px;height:7px}
-.soundwave{height:42px;display:flex;align-items:center;justify-content:center;gap:4px;margin:21px auto 8px}
-.soundwave i{width:4px;height:12px;border-radius:10px;background:#f6d33b;opacity:.9}
-.soundwave i:nth-child(2n){height:23px}.soundwave i:nth-child(3n){height:32px}.soundwave i:nth-child(4n){height:17px}
+.soundwave{height:58px;display:flex;align-items:flex-end;justify-content:center;gap:5px;margin:21px auto 8px}
+.soundwave i{display:block;flex:none;width:6px;height:8px;border-radius:999px;background:linear-gradient(180deg,#ffe55a 0%,#f6d33b 55%,#eeb700 100%);box-shadow:0 0 7px #ffd52d38;opacity:.98;transform-origin:bottom center}
+.soundwave i:nth-child(1){height:8px}
+.soundwave i:nth-child(2){height:12px}
+.soundwave i:nth-child(3){height:20px}
+.soundwave i:nth-child(4){height:36px}
+.soundwave i:nth-child(5){height:22px}
+.soundwave i:nth-child(6){height:16px}
+.soundwave i:nth-child(7){height:10px}
+.soundwave i:nth-child(8){height:58px}
+.soundwave i:nth-child(9){height:25px}
+.soundwave i:nth-child(10){height:46px}
+.soundwave i:nth-child(11){height:21px}
+.soundwave i:nth-child(12){height:13px}
+.soundwave i:nth-child(13){height:8px}
+.soundwave i:nth-child(14){height:17px}
+.soundwave i:nth-child(15){height:11px}
 .soundwave.playing i{animation:wave .72s ease-in-out infinite alternate}
-.soundwave.playing i:nth-child(2n){animation-delay:.18s}.soundwave.playing i:nth-child(3n){animation-delay:.36s}
-@keyframes wave{from{transform:scaleY(.35)}to{transform:scaleY(1.35)}}
+.soundwave.playing i:nth-child(3n){animation-delay:.16s}
+.soundwave.playing i:nth-child(3n + 1){animation-delay:.32s}
+.soundwave.playing i:nth-child(5n){animation-delay:.48s}
+@keyframes wave{from{transform:scaleY(.42)}to{transform:scaleY(1.12)}}
 h1{font-size:clamp(24px,5vw,33px);margin:8px 0 5px;letter-spacing:-.04em}
 .player-status{margin:0;color:#d8e4ff;font-size:13px;min-height:20px}
 .play-button{display:grid;place-items:center;width:82px;height:82px;border:0;border-radius:50%;margin:24px auto 12px;color:#071b70;background:linear-gradient(145deg,#ffeb87,#f1c000);box-shadow:0 8px 28px #f5ca3155,inset 0 2px 2px #fff9;cursor:pointer;transition:transform .15s}
