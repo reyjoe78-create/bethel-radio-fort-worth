@@ -59,7 +59,7 @@ function renderPlayback(isPlaying){
 
 playButton.addEventListener("click",async()=>{
   if(!streamUrl){statusText.textContent="The station stream has not been configured.";return;}
-  if(!audio.paused){audio.pause();renderPlayback(false);statusText.textContent="Playback paused";return;}
+  if(!audio.paused){audio.pause();renderPlayback(false);statusText.textContent="Reproducción en pausa";return;}
   try{
     if(audio.src!==streamUrl)audio.src=streamUrl;
     audio.load();
