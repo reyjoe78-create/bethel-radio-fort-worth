@@ -53,7 +53,7 @@ function renderPlayback(isPlaying){
   playIcon.hidden=isPlaying;
   pauseIcon.hidden=!isPlaying;
   playButton.setAttribute("aria-label",isPlaying?"Pause live radio":"Play live radio");
-  playHint.textContent=isPlaying?"PAUSE":"PLAY";
+  playHint.textContent=isPlaying?"PAUSAR":"REPRODUCIR";
   soundwave.classList.toggle("playing",isPlaying);
 }
 
