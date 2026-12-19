@@ -8,6 +8,7 @@
   // Rounded golden waveform styling included in this release.
   // Spanish live playback status included in this release.
   // Spanish playback-paused status included in this release.
+  // Spanish initial connection status included in this release.
   // Listener assets and stream configuration are deployed with this Worker.
   "assets": {
     "directory": ".",
