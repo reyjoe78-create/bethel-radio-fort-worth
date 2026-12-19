@@ -10,6 +10,7 @@
   // Spanish playback-paused status included in this release.
   // Spanish initial connection status included in this release.
   // Spanish play/pause hint included in this release.
+  // Shared single-icon play/pause control included in this release.
   // Listener assets and stream configuration are deployed with this Worker.
   "assets": {
     "directory": ".",
