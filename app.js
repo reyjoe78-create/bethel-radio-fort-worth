@@ -1,7 +1,6 @@
 const audio=document.getElementById("radioAudio");
 const playButton=document.getElementById("playButton");
-const playIcon=document.getElementById("playIcon");
-const pauseIcon=document.getElementById("pauseIcon");
+const toggleIconPath=document.getElementById("toggleIconPath");
 const statusText=document.getElementById("playerStatus");
 const playHint=document.getElementById("playHint");
 const soundwave=document.getElementById("soundwave");
@@ -50,9 +49,11 @@ muteButton.addEventListener("click",()=>{
 setVolume(80);
 
 function renderPlayback(isPlaying){
-  playIcon.hidden=isPlaying;
-  pauseIcon.hidden=!isPlaying;
-  playButton.setAttribute("aria-label",isPlaying?"Pause live radio":"Play live radio");
+  toggleIconPath.setAttribute("d",isPlaying
+    ? "M6.5 5h4v14h-4zM13.5 5h4v14h-4z"
+    : "M8 5.6c0-1 1.1-1.5 1.9-1l10 6.4a1.2 1.2 0 0 1 0 2L9.9 19.4c-.8.5-1.9 0-1.9-1V5.6Z"
+  );
+  playButton.setAttribute("aria-label",isPlaying?"Pausar la transmisión":"Reproducir la transmisión");
   playHint.textContent=isPlaying?"PAUSAR":"REPRODUCIR";
   soundwave.classList.toggle("playing",isPlaying);
 }
