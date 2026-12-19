@@ -66,13 +66,13 @@ playButton.addEventListener("click",async()=>{
     statusText.textContent="Connecting to Bethel Radio…";
     await audio.play();
     renderPlayback(true);
-    statusText.textContent="You are listening live";
+    statusText.textContent="Estás escuchando en directo";
   }catch(error){
     renderPlayback(false);
     statusText.textContent="Could not start the stream. Please check your connection and try again.";
   }
 });
-audio.addEventListener("playing",()=>{renderPlayback(true);statusText.textContent="You are listening live";});
+audio.addEventListener("playing",()=>{renderPlayback(true);statusText.textContent="Estás escuchando en directo";});
 audio.addEventListener("pause",()=>renderPlayback(false));
 audio.addEventListener("waiting",()=>{statusText.textContent="Buffering live audio…";});
 audio.addEventListener("error",()=>{renderPlayback(false);statusText.textContent="The live stream is temporarily unavailable.";});
