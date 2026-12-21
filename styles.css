@@ -102,3 +102,43 @@ footer .whatsapp-link:active{
   background:#ff3030;
   box-shadow:0 0 0 5px #ff303033,0 0 12px #ff303055;
 }
+
+
+/* Minimal outlined social buttons matching the listener reference */
+.social-links{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  margin:26px auto 0;
+}
+.social-link{
+  width:42px;
+  height:42px;
+  display:grid;
+  place-items:center;
+  color:#f5f8ff;
+  border:1px solid rgba(226,237,255,.38);
+  border-radius:3px;
+  background:rgba(255,255,255,.035);
+  text-decoration:none;
+  transition:color .18s ease,border-color .18s ease,background .18s ease,transform .18s ease,box-shadow .18s ease;
+}
+.social-link svg{
+  display:block;
+  width:19px;
+  height:19px;
+  fill:currentColor;
+}
+.social-link:hover,
+.social-link:focus-visible{
+  color:#ffe04a;
+  border-color:rgba(255,224,74,.8);
+  background:rgba(255,255,255,.09);
+  box-shadow:0 5px 18px rgba(0,8,48,.22);
+  transform:translateY(-2px);
+}
+.social-link:focus-visible{
+  outline:2px solid #ffe04a;
+  outline-offset:3px;
+}
