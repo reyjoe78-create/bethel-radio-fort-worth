@@ -3,7 +3,7 @@
   "name": "bethel-radio-fort-worth",
   "main": "src/worker.js",
   "compatibility_date": "2026-12-18",
-  // Updated transparent Bethel Radio logo asset included in this release.
+  // Publish the supplied transparent logo asset to the production listener app.
   // Footer contact details are included in the deployed static assets.
   // Live indicator styling update included in this release.
   // Rounded golden waveform styling included in this release.
