@@ -4,7 +4,6 @@ const toggleIconPath=document.getElementById("toggleIconPath");
 const statusText=document.getElementById("playerStatus");
 const playHint=document.getElementById("playHint");
 const soundwave=document.getElementById("soundwave");
-const installButton=document.getElementById("installButton");
 const streamUrl=(window.BETHEL_STREAM_URL||"").trim();
 
 const muteButton=document.getElementById("muteButton");
@@ -13,7 +12,6 @@ const mutedIcon=document.getElementById("mutedIcon");
 const volumeSlider=document.getElementById("volumeSlider");
 const volumeValue=document.getElementById("volumeValue");
 let lastAudibleVolume=80;
-let installPrompt=null;
 
 function renderVolume(){
   const isMuted=audio.muted || audio.volume===0;
@@ -78,19 +76,6 @@ audio.addEventListener("pause",()=>renderPlayback(false));
 audio.addEventListener("waiting",()=>{statusText.textContent="Buffering live audio…";});
 audio.addEventListener("error",()=>{renderPlayback(false);statusText.textContent="The live stream is temporarily unavailable.";});
 
-window.addEventListener("beforeinstallprompt",event=>{
-  event.preventDefault();
-  installPrompt=event;
-  installButton.hidden=false;
-});
-installButton.addEventListener("click",async()=>{
-  if(!installPrompt)return;
-  installPrompt.prompt();
-  await installPrompt.userChoice;
-  installPrompt=null;
-  installButton.hidden=true;
-});
-window.addEventListener("appinstalled",()=>{installButton.hidden=true;});
 if("serviceWorker" in navigator && location.protocol.startsWith("http")){
   window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
 }
