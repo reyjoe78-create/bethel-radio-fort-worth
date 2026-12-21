@@ -13,6 +13,7 @@
   // Shared single-icon play/pause control included in this release.
   // Duplicate top header label removed from the listener app.
   // Frequency line separator removed from the listener app.
+  // Official social media links included in the listener app.
   // Listener assets and stream configuration are deployed with this Worker.
   "assets": {
     "directory": ".",
