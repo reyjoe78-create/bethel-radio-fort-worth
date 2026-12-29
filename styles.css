@@ -150,3 +150,15 @@ svg[hidden]{display:none!important}
 .footer-bottom span{color:#737f9b;font-size:10px;font-weight:700;letter-spacing:.15em}
 @media(max-width:620px){.site-footer{padding:28px 20px calc(22px + env(safe-area-inset-bottom))}.footer-contact-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 18px}.footer-item h2{margin-bottom:10px}.site-footer .social-links{margin-top:28px}}
 @media(max-width:350px){.footer-contact-grid{grid-template-columns:1fr;gap:24px}.footer-item p{max-width:250px}}
+
+
+/* Official Bethel Radio app download badges in the Sintoniza footer column */
+.footer-store-links{display:flex;flex-direction:column;align-items:center;gap:8px;width:100%;margin:4px 0 9px}
+.footer-store-badge{width:min(176px,100%);min-height:42px;display:flex;align-items:center;justify-content:flex-start;gap:10px;padding:6px 11px;border:1px solid rgba(255,255,255,.32);border-radius:7px;background:linear-gradient(145deg,#111827,#030712);color:#fff;text-decoration:none;text-align:left;box-shadow:0 4px 12px rgba(0,0,0,.22);transition:border-color .18s ease,transform .18s ease,box-shadow .18s ease}
+.footer-store-badge:hover,.footer-store-badge:focus-visible{border-color:#ffe04a;transform:translateY(-1px);box-shadow:0 6px 16px rgba(0,0,0,.3)}
+.footer-store-badge:focus-visible{outline:2px solid #ffe04a;outline-offset:3px}
+.footer-store-badge svg{display:block;flex:none;width:23px;height:23px}
+.footer-store-badge .store-apple-icon{fill:#fff}
+.footer-store-badge span{display:flex;flex-direction:column;gap:1px}
+.footer-store-badge small{font-size:8px;line-height:1.1;letter-spacing:.08em;color:#cbd5e1;font-weight:600}
+.footer-store-badge strong{font-size:14px;line-height:1.1;letter-spacing:0;color:#fff;font-weight:750}

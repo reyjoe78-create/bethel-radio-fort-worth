@@ -17,6 +17,7 @@
   // Official social media links included in the listener app.
   // Custom Install app button removed; browser-native installation remains available.
   // Redesigned full-width footer with contact, tuning, location and support links.
+  // App Store and Google Play links added to the Sintoniza footer column.
   // Social icons ordered Facebook, Instagram, YouTube.
   // Listener assets and stream configuration are deployed with this Worker.
   "assets": {

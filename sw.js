@@ -1,4 +1,4 @@
-const CACHE_NAME = "bethel-radio-shell-v26";
+const CACHE_NAME = "bethel-radio-shell-v27";
 const APP_SHELL = [
   "./",
   "./index.html",
