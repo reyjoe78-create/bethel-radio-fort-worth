@@ -17,6 +17,7 @@
   // Official social media links included in the listener app.
   // Custom Install app button removed; browser-native installation remains available.
   // Redesigned full-width footer with contact, tuning, location and support links.
+  // Minimal footer styling applied to the production listener app.
   // Publish App Store and Google Play download badges in the Sintoniza footer column.
   // Zelle giving button uses the church's supplied recipient email and official Zelle QR page.
   // Social icons ordered Facebook, Instagram, YouTube.
