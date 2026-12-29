@@ -52,8 +52,6 @@ h1{font-size:clamp(24px,5vw,33px);margin:8px 0 5px;letter-spacing:-.04em}
 .mission strong{font-size:14px}.mission p{margin:4px 0 0;color:#d3defb;font-size:12px}
 .quick-links{display:flex;justify-content:center;gap:24px;margin:19px 0 4px}
 .quick-links a{color:#eef3ff;font-size:12px;text-decoration:none;border-bottom:1px solid #ffffff75;padding-bottom:3px}
-footer{margin-top:auto;padding-top:32px;text-align:center;color:#e8edff;font-size:10px;font-weight:900;letter-spacing:.2em;display:flex;flex-direction:column;gap:7px}
-footer span{font-size:11px;font-weight:400;letter-spacing:0;color:#c5d3ff}
 @media(min-height:850px){.brand{padding-top:62px;padding-bottom:38px}.player{padding-top:34px;padding-bottom:31px}}
 @media(max-width:380px){.page{padding-left:16px;padding-right:16px}.brand{padding-top:34px}.logo{width:100%}}
 /* Supplied Bethel Radio blue-gradient background */
@@ -72,26 +70,6 @@ body{background-image:url("data:image/webp;base64,UklGRgYEAABXRUJQVlA4IPoDAADQMw
 
 /* Safari/iOS: respect hidden on inactive SVG player controls */
 svg[hidden]{display:none!important}
-
-
-/* WhatsApp contact link in the footer — gold gradient to match the Fort Worth logo */
-footer .whatsapp-link{
-  display:inline-block;
-  background:linear-gradient(180deg,#ffe55a 0%,#eeb700 100%);
-  background-clip:text;
-  -webkit-background-clip:text;
-  color:transparent;
-  -webkit-text-fill-color:transparent;
-  text-decoration:none!important;
-  font-weight:800;
-  letter-spacing:.02em;
-}
-footer .whatsapp-link:hover,
-footer .whatsapp-link:focus,
-footer .whatsapp-link:focus-visible,
-footer .whatsapp-link:active{
-  text-decoration:none!important;
-}
 
 
 /* Red live-status label and matching red indicator dot */
@@ -140,3 +118,35 @@ footer .whatsapp-link:active{
   outline:2px solid #ffe04a;
   outline-offset:3px;
 }
+
+
+/* Full-width contact footer inspired by the supplied reference */
+.site-footer{
+  position:relative;
+  left:50%;
+  width:100vw;
+  transform:translateX(-50%);
+  margin:38px 0 calc(-24px - env(safe-area-inset-bottom));
+  padding:34px 22px calc(24px + env(safe-area-inset-bottom));
+  color:#f5f7ff;
+  background:linear-gradient(155deg,rgba(2,8,31,.97),rgba(1,5,20,.99));
+  border-top:1px solid rgba(255,255,255,.12);
+}
+.footer-inner{width:min(100%,980px);margin:0 auto}
+.footer-contact-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.footer-item{min-width:0;text-align:center;display:flex;flex-direction:column;align-items:center}
+.footer-icon{width:23px;height:23px;margin:0 0 13px;color:#e8c84d;fill:currentColor}
+.footer-item h2{margin:0 0 13px;font-size:14px;font-weight:800;letter-spacing:0;color:#fff}
+.footer-item p{margin:0 0 8px;color:#aab3ca;font-size:12px;line-height:1.65;font-weight:400;letter-spacing:0}
+.footer-link{color:#d6dced;font-size:12px;line-height:1.5;text-decoration:none;text-underline-offset:3px;transition:color .18s ease}
+.footer-link:hover,.footer-link:focus-visible{color:#ffe04a;text-decoration:underline}
+.footer-link:focus-visible{outline:2px solid #ffe04a;outline-offset:3px;border-radius:2px}
+.site-footer .social-links{margin:29px auto 0;gap:10px}
+.site-footer .social-link{width:38px;height:38px;color:#c7cfdf;border-color:rgba(255,255,255,.18);background:rgba(255,255,255,.025)}
+.site-footer .social-link svg{width:17px;height:17px}
+.site-footer .social-link:hover,.site-footer .social-link:focus-visible{color:#ffe04a;border-color:rgba(255,224,74,.72);background:rgba(255,255,255,.06)}
+.footer-bottom{margin-top:24px;padding-top:18px;border-top:1px solid rgba(255,255,255,.10);text-align:center}
+.footer-bottom p{margin:0 0 7px;color:#aab3ca;font-size:11px;letter-spacing:0;font-weight:500;line-height:1.5}
+.footer-bottom span{color:#737f9b;font-size:10px;font-weight:700;letter-spacing:.15em}
+@media(max-width:620px){.site-footer{padding:28px 20px calc(22px + env(safe-area-inset-bottom))}.footer-contact-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 18px}.footer-item h2{margin-bottom:10px}.site-footer .social-links{margin-top:28px}}
+@media(max-width:350px){.footer-contact-grid{grid-template-columns:1fr;gap:24px}.footer-item p{max-width:250px}}
