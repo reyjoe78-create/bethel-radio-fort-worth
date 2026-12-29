@@ -19,7 +19,7 @@
   // Redesigned full-width footer with contact, tuning, location and support links.
   // Minimal footer styling applied to the production listener app.
   // Zelle giving section shows only a direct Enviar por Zelle link.
-  // Contact section restored with a discreet WhatsApp link; phone number stays hidden.
+  // Contact link label shortened to Escribenos; WhatsApp target remains linked.
   // Publish App Store and Google Play download badges in the Sintoniza footer column.
   // Zelle giving button uses the church's supplied recipient email and official Zelle QR page.
   // Social icons ordered Facebook, Instagram, YouTube.
