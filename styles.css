@@ -162,3 +162,17 @@ svg[hidden]{display:none!important}
 .footer-store-badge span{display:flex;flex-direction:column;gap:1px}
 .footer-store-badge small{font-size:8px;line-height:1.1;letter-spacing:.08em;color:#cbd5e1;font-weight:600}
 .footer-store-badge strong{font-size:14px;line-height:1.1;letter-spacing:0;color:#fff;font-weight:750}
+
+
+/* Church Zelle giving details and secure handoff to the official Zelle page */
+.zelle-recipient{width:100%;display:flex;flex-direction:column;align-items:center;gap:5px;margin:6px 0 11px}
+.zelle-recipient span{font-size:8px;font-weight:800;letter-spacing:.12em;color:#9aa7c0}
+.zelle-recipient strong{max-width:100%;font-size:11px;line-height:1.4;letter-spacing:.01em;color:#fff;font-weight:800;overflow-wrap:anywhere}
+.zelle-recipient a{font-size:11px;line-height:1.4;color:#e7d36d;text-decoration:none;overflow-wrap:anywhere}
+.zelle-recipient a:hover,.zelle-recipient a:focus-visible{text-decoration:underline}
+.zelle-button{width:min(180px,100%);min-height:37px;display:flex;align-items:center;justify-content:center;gap:9px;padding:8px 12px;border:1px solid rgba(231,211,109,.56);border-radius:7px;background:linear-gradient(145deg,rgba(231,211,109,.18),rgba(231,211,109,.07));color:#ffe16a;text-decoration:none;font-size:12px;line-height:1.2;box-shadow:0 4px 14px rgba(0,0,0,.18);transition:background .18s ease,border-color .18s ease,transform .18s ease}
+.zelle-button:hover,.zelle-button:focus-visible{background:rgba(231,211,109,.22);border-color:#ffe16a;transform:translateY(-1px)}
+.zelle-button:focus-visible{outline:2px solid #ffe16a;outline-offset:3px}
+.zelle-button strong{font-weight:800}
+.zelle-button span{font-size:14px}
+.footer-item p.zelle-note{max-width:230px;margin:8px 0 0;color:#7f8ba4;font-size:9px;line-height:1.5}
